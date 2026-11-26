@@ -143,7 +143,7 @@ class BookSystem:
                 self.add_books()
                 self.save_books()
             elif choice == 2:
-                self.find_books()
+                break
             elif choice == 3:
                 self.update_books()
                 self.save_books()
